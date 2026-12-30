@@ -1,7 +1,7 @@
-"use client";
+// "use client";
 
-import DoctorDashboard from "./doctor-dashboard";
+// import DoctorDashboard from "./doctor-dashboard";
 
-export default function DoctorDashboardPage() {
-  return <DoctorDashboard />;
-}
+// export default function DoctorDashboardPage() {
+//   return <DoctorDashboard />;
+// }
